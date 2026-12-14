@@ -23,4 +23,9 @@ module top_tb;
 
         $finish;
     end
+
+    initial begin
+        $dumpfile("done.vcd");
+        $dumpvars(0, top_tb);
+    end
 endmodule
