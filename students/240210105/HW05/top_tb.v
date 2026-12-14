@@ -6,20 +6,20 @@ module tb_cd4511;
     wire a, b, c, d, e, f, g;
 
     CD4511 uut(
-        .A0(A0),
-        .A1(A1),
-        .A2(A2),
-        .A3(A3),
-        .a(a),
-        .b(b),
-        .c(c),
-        .d(d),
-        .e(e),
-        .f(f),
-        .g(g),
-        .LE(LE),
-        .BL_n(BL_n),
-        .LT_n(LT_n)
+        A0(A0),
+        A1(A1),
+        A2(A2),
+        A3(A3),
+        a(a),
+        b(b),
+        c(c),
+        d(d),
+        e(e),
+        f(f),
+        g(g),
+        LE(LE),
+        BL_n(BL_n),
+        LT_n(LT_n)
     );
 
     initial begin
