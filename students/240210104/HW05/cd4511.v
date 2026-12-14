@@ -3,7 +3,7 @@ module cd4511(A, B, C, D, a, b, c, d, e, f, g);
 	output a, b, c, d, e, f, g;	// 七段输出，高电平点亮
 	reg a, b, c, d, e, f, g;
 
-	always @(*)
+	always @(A or B or C or D)
 	begin
 		case ({D, C, B, A})
 			4'd0: {a,b,c,d,e,f,g} = 7'b111_1110;
