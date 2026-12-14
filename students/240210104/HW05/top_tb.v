@@ -4,7 +4,7 @@ module top_tb;
 	wire [3:0] bcd;
 	wire [6:0] seg;
 
-	cd4511 cd4511_inst(A, B, C, D, a, b, c, d, e, f, g);
+	cd4511 u_cd4511(A, B, C, D, a, b, c, d, e, f, g);
 
 	assign bcd = {D, C, B, A};
 	assign seg = {a, b, c, d, e, f, g};
@@ -24,6 +24,6 @@ module top_tb;
 		{D,C,B,A} = 4'd7; #20;
 		{D,C,B,A} = 4'd8; #20;
 		{D,C,B,A} = 4'd9; #20;
-		$finish;
+		#20 $finish;
 	end
 endmodule
