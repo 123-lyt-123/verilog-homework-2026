@@ -1,8 +1,10 @@
-module cd4511( input A,B,C,D,output reg a,b,c,d,e,f,g);
+module cd4511(A,B,C,D,a,b,c,d,e,f,g);
+	input A,B,C,D;
+	output reg a,b,c,d,e,f,g;
 	reg [3:0] bcd;
 	always @(*) begin
-  bcd= {D,C,B,A};
-  case(bcd)
+   	 bcd = {D,C,B,A};
+   	 case(bcd)
        		 4'd0: {a,b,c,d,e,f,g} = 7'b111_1110;
        		 4'd1: {a,b,c,d,e,f,g} = 7'b011_0000;
         	 4'd2: {a,b,c,d,e,f,g} = 7'b110_1101;
