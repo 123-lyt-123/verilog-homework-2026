@@ -1,4 +1,3 @@
-`timescale 1ns/1ps
 module t74ls138(A2, A1, A0, G1, G2A, G2B, Y0, Y1, Y2, Y3, Y4, Y5, Y6, Y7);
 	input A2, A1, A0;			// 三路地址输入，A0 为最低位
 	input G1, G2A, G2B;			// 使能端，G1 高有效，G2A、G2B 低有效

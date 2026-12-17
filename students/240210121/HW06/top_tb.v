@@ -1,4 +1,3 @@
-`timescale 1ns/1ps
 module top_tb;
 	reg A2, A1, A0;
 	reg G1, G2A, G2B;
