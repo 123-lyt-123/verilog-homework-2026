@@ -1,23 +1,12 @@
-`timescale 1ns/1ps
-
 module top_tb;
-        reg  A;
-        reg  B;
-        reg  C;
-        reg  D;
-        wire a;
-        wire b;
-        wire c;
-        wire d;
-        wire e;
-        wire f;
-        wire g;
+        reg  A,B,C,D;
+        wire a,b,c,d,e,f,g;
 
         cd4511 uut(A, B, C, D, a, b, c, d, e, f, g);
 
         initial begin
                 $dumpfile("report.vcd");
-                $dumpvars(0, top_tb);
+                $dumpvars();
 
                 {D, C, B, A} = 4'd0; #20;
                 {D, C, B, A} = 4'd1; #20;
