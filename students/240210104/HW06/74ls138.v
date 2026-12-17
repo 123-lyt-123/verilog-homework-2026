@@ -1,13 +1,13 @@
-module t74ls138(A2, A1, A0, G1, G2A, G2B, Y0, Y1, Y2, Y3, Y4, Y5, Y6, Y7);
-	input A2, A1, A0;			// 地址输入，A0 最低位
+module t74ls138(C, B, A, G1, G2A, G2B, Y0, Y1, Y2, Y3, Y4, Y5, Y6, Y7);
+	input C, B, A;				// 地址输入，A 最低位，C 最高位
 	input G1, G2A, G2B;			// 使能端：G1 高有效，G2A、G2B 低有效
 	output Y0, Y1, Y2, Y3, Y4, Y5, Y6, Y7;	// 八个输出，低电平有效
 	reg Y0, Y1, Y2, Y3, Y4, Y5, Y6, Y7;
 
-	always @(A2 or A1 or A0 or G1 or G2A or G2B)
+	always @(C or B or A or G1 or G2A or G2B)
 	begin
 		if (G1 == 1'b1 && G2A == 1'b0 && G2B == 1'b0)
-			case ({A2, A1, A0})
+			case ({C, B, A})
 				3'd0: {Y7,Y6,Y5,Y4,Y3,Y2,Y1,Y0} = 8'b1111_1110;
 				3'd1: {Y7,Y6,Y5,Y4,Y3,Y2,Y1,Y0} = 8'b1111_1101;
 				3'd2: {Y7,Y6,Y5,Y4,Y3,Y2,Y1,Y0} = 8'b1111_1011;
