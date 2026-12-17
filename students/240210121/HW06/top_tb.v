@@ -8,7 +8,7 @@ module top_tb;
 	assign addr = {A2, A1, A0};
 	assign y = {Y7, Y6, Y5, Y4, Y3, Y2, Y1, Y0};
 
-	t74ls138 u_t74ls138(A2, A1, A0, G1, G2A, G2B, Y0, Y1, Y2, Y3, Y4, Y5, Y6, Y7);
+	ls138 u_ls138(A2, A1, A0, G1, G2A, G2B, Y0, Y1, Y2, Y3, Y4, Y5, Y6, Y7);
 
 	initial
 	begin
